@@ -1,7 +1,7 @@
 ---
-title: How to connect a Zoom MCP with Codex (4 steps)
-link: https://www.merge.dev/blog/zoom-mcp-codex
-published: '2026-06-16'
+title: How to connect a UKG Pro MCP with Codex (4 steps)
+link: https://www.merge.dev/blog/ukg-pro-mcp-codex
+published: '2026-07-14'
 provider: merge
 repo: https://github.com/api-evangelist/merge
 domain: www.merge.dev
