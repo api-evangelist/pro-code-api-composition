@@ -1,8 +1,8 @@
 ---
-title: Nous ships MCP Serve so Hermes chats become tools inside Claude Code, Cursor,
-  and Codex
-link: https://x.com/HermesWatcher/status/2118795581607075980
-published: '2026-11-06'
+title: Procedura turns text or a reference image into editable 3D models from inside
+  Codex or Claude Code via MCP
+link: https://x.com/dextune/status/2119693976265474176
+published: '2026-11-09'
 provider: aligned-news
 repo: https://github.com/api-evangelist/aligned-news
 domain: x.com
